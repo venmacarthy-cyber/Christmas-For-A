@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merry Christmas, Alfred ❤️</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <main class="container">
+        <audio id="christmasMusic" loop>
+    <source src="assets/music/christmas.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicButton" class="music-button">
+    🎵 Play Our Christmas Music
+</button>
+
+        <!-- Welcome screen -->
+        <section id="welcomeScreen" class="screen active">
+            <p class="subtitle">A little Christmas surprise for you</p>
+
+            <h1>Merry Christmas,<br>Alfred ❤️</h1>
+
+            <div class="gift">🎁</div>
+
+            <p class="message">
+                Before you receive your gift,
+                there's something you need to do...
+            </p>
+
+            <button id="startButton">Let's Begin ❤️</button>
+            <div class="countdown-section">
+    <h2>Counting Down to Christmas 🎄</h2>
+    <div id="countdown">Loading...</div>
+</div>
+        </section>
+
+        <!-- Quiz screen -->
+        <section id="quizScreen" class="screen">
+
+            <p class="subtitle">THE CHRISTMAS LOVE CHALLENGE</p>
+
+            <h2 id="questionNumber">Question 1 of 5</h2>
+
+            <div class="progress">
+                <div id="progressBar"></div>
+            </div>
+
+            <h1 id="questionText"></h1>
+
+            <input
+                type="text"
+                id="answerInput"
+                placeholder="Type your answer here..."
+                autocomplete="off"
+            >
+
+            <button id="submitAnswer">Submit Answer ❤️</button>
+
+            <p id="feedback"></p>
+
+        </section>
+
+        <!-- Final question -->
+        <section id="finalQuestionScreen" class="screen">
+
+            <p class="subtitle">ONE LAST QUESTION...</p>
+
+            <h1>Do you love me? ❤️</h1>
+
+            <div class="choice-area" id="choiceArea">
+                <button id="yesButton">YES ❤️</button>
+                <button id="noButton">NO 🙄</button>
+            </div>
+
+            <p id="finalFeedback"></p>
+
+        </section>
+
+        <!-- Unlocked screen -->
+        <section id="unlockedScreen" class="screen">
+
+            <div class="gift">💝</div>
+
+            <p class="subtitle">CONGRATULATIONS, ALFRED!</p>
+
+            <h1>You Unlocked Your Gift! ❤️</h1>
+
+            <p class="message">
+                You passed all five questions.
+                Now your real Christmas surprise awaits...
+            </p>
+
+            <button id="revealButton">Reveal My Christmas Gift 🎁</button>
+
+          <div id="giftMessage" class="hidden">
+
+    <div class="letter-envelope">💌</div>
+
+    <h2>A Letter For You, Alfred</h2>
+
+    <p class="message">
+        My love,
+
+        <br><br>
+
+        Merry Christmas, my darling.
+        Even though we are miles apart, you remain
+        someone incredibly special to me.
+
+        <br><br>
+
+        Thank you for being part of my life,
+        for the memories we have created,
+        and for the moments still waiting for us.
+
+        <br><br>
+
+        I hope one day we get to celebrate Christmas
+        side by side, holding hands instead of
+        counting the miles between us.
+
+        <br><br>
+
+        I love you, Alfred. ❤️
+    </p>
+
+    <p class="subtitle">Forever your girl ❤️</p>
+
+</div>
+<div class="memory-gallery hidden">
+
+    <h2>Our Little Memories ❤️</h2>
+
+    <p class="message">
+        A few moments I wish I could relive with you.
+    </p>
+
+    <div class="photos">
+        <img src="assets/images/photo1.jpg" alt="Our first memory">
+        <img src="assets/images/photo2.jpg" alt="A special memory">
+        <img src="assets/images/photo3.jpg" alt="Another beautiful memory">
+    </div>
+
+<div class="christmas-tree-section hidden">
+
+    <h2>A Little Christmas Magic 🌟</h2>
+
+    <p class="message">
+        There's one more little surprise waiting for you...
+    </p>
+
+    <div id="christmasTree" class="christmas-tree">
+        🎄
+    </div>
+
+    <button id="treeButton">
+        Light Up Our Christmas ❤️
+    </button>
+
+    <p id="treeMessage" class="hidden message">
+        My wish this Christmas is that one day,
+        we won't have to celebrate from miles apart.
+        I want to share these beautiful moments
+        right beside you. ❤️
+    </p>
+
+</div>
+
+<div class="future-section hidden">
+
+    <h2>Our Future Together ❤️</h2>
+
+    <div class="future-icon">🥂</div>
+
+    <p class="message">
+        This is not just about Christmas.
+        It's about all the beautiful moments
+        I hope we get to share in the future.
+    </p>
+
+    <button id="futureButton">
+        There's Something I Want You to Know ❤️
+    </button>
+
+    <p id="futureMessage" class="hidden message">
+        I look forward to the day when distance
+        is no longer part of our love story.
+        Until then, I choose us, and I look forward
+        to everything we still have to experience together.
+        ❤️
+    </p>
+
+</div>
+<div class="hidden-wish-section hidden">
+
+    <h2>A Little Wish for You ⭐</h2>
+
+    <div id="wishStar">🌟</div>
+
+    <button id="wishButton">
+        Open My Hidden Wish ❤️
+    </button>
+
+    <p id="wishMessage" class="hidden message">
+        My Christmas wish is simple:
+        more memories, more laughter,
+        more adventures, and one day,
+        waking up beside you.
+        I hope we get to experience
+        all of it together. ❤️
+    </p>
+
+</div>
+<div class="video-section hidden">
+
+    <h2>A Special Video for You ❤️</h2>
+
+    <p class="message">
+        I have something special I want you to watch.
+    </p>
+
+    <div class="video-container">
+        <video id="christmasVideo" controls>
+            <source src="assets/videos/christmas-message.mp4" type="video/mp4">
+            Your browser does not support video playback.
+        </video>
+    </div>
+<div class="final-message-section hidden">
+
+    <div class="final-heart">❤️</div>
+
+    <h2>Until We Meet Again...</h2>
+
+    <p class="message">
+        No matter how many miles separate us,
+        you will always have a special place in my heart.
+        I cannot wait for the day when I get to hold you
+        close and celebrate moments like this together.
+        <br><br>
+        Merry Christmas, my love.
+        Here's to us and everything still waiting for us. ❤️
+    </p>
+
+    <p class="subtitle">I love you, Alfred Abubakar Kao Conteh. Always. ❤️</p>
+<button id="finalButton">One Last Thing, My Love ❤️</button>
+
+<p id="finalButtonMessage" class="hidden message">
+    If I had to choose all over again,
+    I would still choose you. ❤️
+</p>
+</div>
+</div>
+</div>
+
+
+
+        </section>
+
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
