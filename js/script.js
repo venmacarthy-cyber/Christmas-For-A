@@ -216,21 +216,6 @@ wishButton.addEventListener("click", function () {
 
     wishButton.disabled = true;
 
-});const christmasMusic = document.getElementById("christmasMusic");
-const musicButton = document.getElementById("musicButton");
-
-musicButton.addEventListener("click", function () {
-
-    if (christmasMusic.paused) {
-        christmasMusic.play();
-
-        musicButton.textContent = "⏸ Pause Our Christmas Music";
-    } else {
-        christmasMusic.pause();
-
-        musicButton.textContent = "🎵 Play Our Christmas Music";
-    }
-
 });
 const finalButton = document.getElementById("finalButton");
 const finalButtonMessage = document.getElementById("finalButtonMessage");
